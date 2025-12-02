@@ -1,4 +1,3 @@
-import java.math.BigDecimal
 import java.math.BigInteger
 
 fun solveDay2Part1() {
@@ -41,7 +40,6 @@ private fun BigIntegerRange.sumInvalidIds() : BigInteger {
             val pattern = stringValue.take(i)
             val rest = stringValue.drop(i)
             if (rest.chunked(pattern.length).all { it == pattern }) {
-                println("Yes! $stringValue matches $pattern")
                 sum = sum.add(BigInteger.valueOf(passwordInput.toLong()))
                 break
             }
