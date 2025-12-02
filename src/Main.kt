@@ -1,4 +1,4 @@
 fun main() {
 //    println("Hello World!")
-    solvePart1()
+    solveDay2Part1()
 }
