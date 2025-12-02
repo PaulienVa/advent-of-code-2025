@@ -1,6 +1,6 @@
 import java.math.BigInteger
 
-fun solveDay2Part1() {
+fun solveDay2() {
     val instructions = readInput("Day02")
     val ranges = instructions
         .map { it.split(",") }
